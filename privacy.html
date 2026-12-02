@@ -19,7 +19,7 @@
 <body>
   <div class="wrap">
     <h1>Privacy Policy</h1>
-    <p class="muted">No Contact · Last updated 14 November 2026</p>
+    <p class="muted">No Contact · Last updated 16 November 2026</p>
 
     <p>This policy covers the No Contact app for iOS and Android and, where available, its
        widget.</p>
@@ -44,7 +44,8 @@
 
     <h2>Notifications</h2>
     <p>If you allow notifications, every one of them &mdash; daily notes, milestone notes, a short
-       note back after a letter you keep, and 30-day look-backs at your journal &mdash; is written
+       note back after a letter you keep, 30-day look-backs at your journal, and a reminder before a
+       free trial ends &mdash; is written
        and scheduled <strong>locally on your device</strong>. Milestone notes can quote the reasons
        you typed during setup; those reasons stay on your phone, and you can turn quoting off in
        Settings. Nothing is sent to a server: we do not run a notification server and cannot see
@@ -67,11 +68,11 @@
        store: <strong>Apple</strong> (App Store) on iPhone, or <strong>Google</strong> (Google Play
        Billing) on Android. On both platforms, the paywall and purchase status are managed through
        <strong>Superwall</strong>, our paywall provider. Superwall is set up when the app opens, so
-       for every user it receives an anonymous device identifier and an app-assigned ID, and paywall
+       for every user it receives a random device identifier and a random app-assigned ID (the support ID shown in Settings), and paywall
        interaction events
        (such as a paywall being shown or closed), and, if you buy, your purchase history and
        subscription status. If a short optional question appears after a purchase, the choice you
-       tap (from fixed options; no typing) is sent to Superwall with the same anonymous identifier.
+       tap (from fixed options; no typing) is sent to Superwall with the same random identifier.
        Superwall also derives an approximate location from your IP address
        and receives device diagnostic data (crash and performance data). This data, and the
        subscription information described in the next paragraph, is used only for app
@@ -87,9 +88,9 @@
        equal protection as this policy
        (<a href="https://superwall.com/legal/privacy-policy">Superwall Privacy Policy</a>,
        <a href="https://superwall.com/legal/dpa">Superwall Data Processing Addendum</a>). Superwall
-       keeps this data for as long as No Contact uses its service. To ask for it to be deleted, email
-       <a href="mailto:z.burakdeniz@gmail.com">z.burakdeniz@gmail.com</a>; we pass the request to
-       Superwall, which helps us carry it out under that addendum.</p>
+       keeps this data for as long as No Contact uses its service. To ask for it to be deleted, see
+       <a href="#retention-deletion">How long data is kept and how to delete it</a>; we pass the
+       request to Superwall, which helps us carry it out under that addendum.</p>
     <p><strong>On Android</strong>, the app also uses these Google Play components, which Google
        operates under <a href="https://policies.google.com/privacy">Google&rsquo;s privacy policy</a>:</p>
     <ul>
@@ -103,6 +104,31 @@
           on.</li>
     </ul>
     <p>The Android app has no advertising ID, analytics SDK or crash-reporting SDK of its own.</p>
+
+    <h2 id="retention-deletion">How long data is kept and how to delete it</h2>
+    <p>Your reasons, journal entries, unsent letters, voice notes and streak are stored on your
+       device. We don&rsquo;t receive them, so there is nothing for us to delete; deleting the app
+       removes them from your device. On iPhone, if you have permanent access, the app also keeps a
+       small marker in your iCloud Keychain so that access survives reinstalling; it contains no
+       content or personal details and is never sent to us.</p>
+    <p>The purchase and paywall data described above (paywall events, purchase and subscription
+       status, your answer to the optional post-purchase question, the approximate location and
+       diagnostic data, and, on iPhone, the Apple Ads attribution details described under
+       <a href="#apple-ads">Apple Ads attribution</a>) is held by Superwall for as long as we use Superwall to run the paywall. It is
+       linked to a support ID: a random code the app creates, not tied to your name or to any
+       account.</p>
+    <p>To ask for this data to be deleted, open <strong>Settings &rsaquo; Support ID</strong> in the
+       app, copy the ID, then use <strong>Settings &rsaquo; Share feedback</strong> and paste it into
+       the email. Sending it is up to you. We ask Superwall to delete the data linked to that ID;
+       Superwall deletes it about 25 days after our request. Revenue amounts and dates, without any
+       identifier, and the transaction records kept by Apple or Google are not deleted. Deleting this
+       data does not cancel a subscription &mdash; cancel it in your Apple Account subscription
+       settings or in Google Play. We aim to reply within 30 days, and once the deletion is complete
+       we delete your email too. We use a support ID you send only to find and delete that data, and
+       we do not keep it together with your email address. To stop the app sending any of this data,
+       delete the app; there is no account to close.</p>
+    <p>The support ID belongs to this installation of the app. If you delete and reinstall it, it
+       gets a new ID, and we can only delete data linked to the ID you send us.</p>
 
     <h2 id="apple-ads">Apple Ads attribution</h2>
     <p>On iPhone, the Superwall library in the app gets an attribution token on your device from
