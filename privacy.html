@@ -19,7 +19,7 @@
 <body>
   <div class="wrap">
     <h1>Privacy Policy</h1>
-    <p class="muted">No Contact · Last updated 7 December 2026</p>
+    <p class="muted">No Contact · Last updated 9 December 2026</p>
 
     <p>This policy covers the No Contact app for iOS and Android and, where available, its
        widget.</p>
@@ -30,8 +30,11 @@
        purchase provider receives limited technical and purchase information and, on iPhone, Apple
        Ads attribution information, none of it linked to your identity, and your app store (Apple
        or Google) handles purchases &mdash; see <a href="#purchases">Purchases</a> and
-       <a href="#apple-ads">Apple Ads attribution</a>. Apart from that, the only thing
-       that leaves the app is a link you can choose to tap &mdash; see
+       <a href="#apple-ads">Apple Ads attribution</a>. Apart from that, on iPhone the app
+       reads one public record from Apple&rsquo;s iCloud to keep the community link in Settings up
+       to date, and nothing else leaves the app unless you choose to send it &mdash; by tapping a
+       link or by emailing us from your own mail app &mdash; see
+       <a href="#community">Community link</a>, <a href="#feedback">Feedback you email us</a> and
        <a href="#partners">Links to partners</a>.</p>
 
     <h2>What we store</h2>
@@ -70,19 +73,26 @@
        <strong>Superwall</strong>, our paywall provider. Superwall is set up when the app opens, so
        for every user it receives a random device identifier and a random app-assigned ID (the support ID shown in Settings), and paywall
        interaction events
-       (such as a paywall being shown or closed), and, if you buy, your purchase history and
+       (such as a paywall being shown or closed) and, if the optional question about cancelling
+       appears, two events that record only that it was shown and whether you sent an email from
+       it, with which of two points it appeared at (after managing your subscription in the app, or
+       on your next open) and the app language (never what you wrote), and, if you buy, your purchase history and
        subscription status. If a short optional question appears after a purchase, the choice you
        tap (from fixed options; no typing) is sent to Superwall with the same random identifier.
        Superwall also derives an approximate location from your IP address
        and receives device diagnostic data (crash and performance data). This data, and the
        subscription information described in the next paragraph, is used only for app
-       functionality (including choosing the message described there) and analytics; it is not
+       functionality (including choosing the message and any offer described there) and analytics; it is not
        linked to your identity and not used for tracking. None of your content (reasons, journal,
        letters, voice notes) is ever sent. We never receive your payment details.</p>
     <p>On iPhone, when you open your No Contact subscription in your Apple Account settings, Apple
        sends Superwall your subscription&rsquo;s transaction ID, product and device language so it
-       can choose a short message to show there. The message is chosen only by product and
-       language; none of your content is involved.</p>
+       can choose a short message to show there. Depending on a group assigned at random from that
+       transaction ID, the message may come with an offer from us, such as a discounted month,
+       which Superwall signs so that Apple can show it. The message and any offer are chosen only
+       by product, language and that group; none of your content is involved. If you accept an
+       offer, Apple processes it like any other App Store purchase, and Superwall receives the
+       updated subscription status described above.</p>
     <p>Superwall acts as our data processor. Its Data Processing Addendum requires it to process
        the purchase and paywall data described in this section only on our documented
        instructions, to use technical and organisational measures designed to prevent
@@ -117,12 +127,16 @@
        small marker in your iCloud Keychain so that access survives reinstalling. It contains no
        content; if access came from a lifetime purchase, it also holds that purchase&rsquo;s App
        Store transaction number so a refund can be matched. It is never sent to us.</p>
-    <p>The purchase and paywall data described above (paywall events, purchase and subscription
+    <p>The purchase and paywall data described above (paywall events, the cancelling-question events, purchase and subscription
        status, your answer to the optional post-purchase question, the approximate location and
        diagnostic data, and, on iPhone, the Apple Ads attribution details described under
        <a href="#apple-ads">Apple Ads attribution</a>) is held by Superwall for as long as we use Superwall to run the paywall. It is
        linked to a support ID: a random code the app creates, not tied to your name or to any
        account.</p>
+    <p>On iPhone, the iCloud ID record and request logs described under
+       <a href="#community">Community link</a> are kept by Apple under its own policy; the logs are
+       visible to us for one week. Because neither tells us who you are, we can&rsquo;t match them
+       to a deletion request.</p>
     <p>To ask for this data to be deleted, open <strong>Settings &rsaquo; Support ID</strong> in the
        app, copy the ID, then use <strong>Settings &rsaquo; Share feedback</strong> and paste it into
        the email. Sending it is up to you. We ask Superwall to delete the data linked to that ID;
@@ -135,6 +149,8 @@
        delete the app; there is no account to close.</p>
     <p>The support ID belongs to this installation of the app. If you delete and reinstall it, it
        gets a new ID, and we can only delete data linked to the ID you send us.</p>
+    <p>Other emails you send us are kept until you ask us to delete them (see
+       <a href="#feedback">Feedback you email us</a>).</p>
 
     <h2 id="apple-ads">Apple Ads attribution</h2>
     <p>On iPhone, the Superwall library in the app gets an attribution token on your device from
@@ -153,7 +169,7 @@
        online therapy service. It is an advertisement: if you subscribe after following that link,
        we earn a commission. We are not affiliated with them beyond that, and they send us no
        information about you.</p>
-    <p>Nothing is sent anywhere unless you tap it. Tapping it opens your browser (Safari on
+    <p>This link sends nothing anywhere unless you tap it. Tapping it opens your browser (Safari on
        iPhone, your default browser on Android), not a browser inside the app. From then on it is an ordinary web visit: the destination &mdash; and the
        click-tracking service that credits the referral (go.online-therapy.com) &mdash; will see
        your IP address, your browser&rsquo;s user agent and the time of the visit, and may set a
@@ -169,17 +185,51 @@
        tap it, and tapping opens your browser. From then on it is an ordinary web visit governed by that
        site&rsquo;s own privacy policy. The app never learns that you tapped it.</p>
 
+    <h2 id="community">Community link</h2>
+    <p>On iPhone, Settings includes a link to r/BreakupRecoveryIn, a Reddit community run by the maker of No
+       Contact. It is peer support, not professional help, it isn&rsquo;t watched for emergencies,
+       and posts there are public. To keep that link up to date, when you open Settings the app may
+       read one small public record from Apple&rsquo;s iCloud (the CloudKit public database), at
+       most once a day. You don&rsquo;t need to be signed in to iCloud, and nothing you wrote and no
+       identifier of ours, such as your support ID, is sent with it. If you are signed in to iCloud,
+       Apple&rsquo;s CloudKit gives your iCloud account a random ID that is unique to No Contact and
+       doesn&rsquo;t reveal who you are, and keeps a record with that ID in the app&rsquo;s iCloud
+       container; it holds no content and no details such as your name or email. CloudKit&rsquo;s
+       logs show us that ID with the time, platform and system version of each request for the past
+       week. We don&rsquo;t use them to identify anyone and we don&rsquo;t combine them with
+       Superwall data. Apple handles the request under
+       <a href="https://www.apple.com/legal/privacy/">Apple&rsquo;s privacy policy</a>. Tapping the
+       link opens Reddit in your browser or the Reddit app; from then on it is an ordinary visit
+       governed by Reddit&rsquo;s privacy policy. The app never learns whether you tapped it.</p>
+
+    <h2 id="feedback">Feedback you email us</h2>
+    <p>If you choose to email us &mdash; from Settings &rsaquo; Share feedback, or, on iPhone, from the optional
+       question that may appear after you turn off a subscription&rsquo;s renewal &mdash; your own
+       mail app sends it, and nothing is sent until you tap Send there. We receive what you write
+       and your email address; for the question about cancelling, the app also adds its version and
+       language to the message. The app adds no support ID, purchase or transaction details. We
+       read these emails to understand what to improve and to reply if you ask us something. We
+       don&rsquo;t answer them with offers or marketing, and we don&rsquo;t match them with the
+       purchase and paywall data held by Superwall; the only exception is a support ID you paste
+       yourself to ask for deletion (see
+       <a href="#retention-deletion">How long data is kept</a>).
+       These emails stay in our Gmail inbox (Google) with no fixed deletion date: we keep them until
+       you ask us to delete them. To have them deleted, write to the same address and we will delete
+       them. This email is not a support or crisis
+       line; if you need help now, visit <a href="https://findahelpline.com">findahelpline.com</a>.</p>
+
     <h2>Analytics &amp; tracking</h2>
     <p>We do not add analytics or crash-reporting SDKs of our own, and we do not use third-party ad
        networks or cross-app tracking; the app does not request tracking permission. The only usage
-       and diagnostic data that leaves the app is the paywall interaction events, the optional
+       and diagnostic data that leaves the app is the paywall interaction events, the two cancelling-question events, the optional
        post-purchase answer, approximate location and diagnostic data described under <a href="#purchases">Purchases</a>
        and, on iPhone, the Apple Ads attribution described under
-       <a href="#apple-ads">Apple Ads attribution</a>, all of which are not linked to your
+       <a href="#apple-ads">Apple Ads attribution</a> and the iCloud request details described
+       under <a href="#community">Community link</a>, all of which are not linked to your
        identity, and, on Android, the data Google&rsquo;s Play components
        handle as described there. The only advertisement in the app is the partner link
        described above: it is a plain link, it loads no ad-network code, and it does nothing at all
-       until you tap it.</p>
+       until you tap it. The community link is our own and earns us nothing.</p>
 
     <h2>Children</h2>
     <p>No Contact is for people aged 18 and over (see the <a href="terms.html">Terms of Use</a>).
