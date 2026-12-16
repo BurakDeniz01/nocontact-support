@@ -19,7 +19,7 @@
 <body>
   <div class="wrap">
     <h1>Privacy Policy</h1>
-    <p class="muted">No Contact · Last updated 13 December 2026</p>
+    <p class="muted">No Contact · Last updated 15 December 2026</p>
 
     <p>This policy covers the No Contact app for iOS and Android and, where available, its
        widget.</p>
@@ -37,9 +37,11 @@
        or Google) handles purchases &mdash; see <a href="#purchases">Purchases</a> and
        <a href="#apple-ads">Apple Ads attribution</a>. Apart from that, on iPhone the app
        reads one public record from Apple&rsquo;s iCloud to keep the in-app community link up
-       to date, and nothing else leaves the app unless you choose to send it &mdash; by tapping a
-       link or by emailing us from your own mail app &mdash; see
-       <a href="#community">Community link</a>, <a href="#feedback">Feedback you email us</a> and
+       to date and, only if you turn on Announcements, saves a subscription with Apple&rsquo;s
+       iCloud so Apple can deliver our announcements. Nothing else leaves the app unless you
+       choose to send it &mdash; by tapping a link or by emailing us from your own mail app
+       &mdash; see <a href="#community">Community link</a>,
+       <a href="#announcements">Announcements</a>, <a href="#feedback">Feedback you email us</a> and
        <a href="#partners">Links to partners</a>.</p>
 
     <h2>What we store</h2>
@@ -51,13 +53,40 @@
        or any server.</p>
 
     <h2>Notifications</h2>
-    <p>If you allow notifications, every one of them &mdash; daily notes, milestone notes, a short
-       note back after a letter you keep, 30-day look-backs at your journal, and, on iPhone, a reminder before a
-       free trial ends &mdash; is written
-       and scheduled <strong>locally on your device</strong>. Milestone notes can quote the reasons
-       you typed during setup; those reasons stay on your phone, and you can turn quoting off in
-       Settings. Nothing is sent to a server: we do not run a notification server and cannot see
-       whether you receive them.</p>
+    <p>If you allow notifications, daily notes, milestone notes, a short note back after a letter
+       you keep, 30-day look-backs at your journal and, on iPhone, a reminder before a free trial
+       ends are written and scheduled <strong>locally on your device</strong>. Milestone notes can
+       quote the reasons you typed during setup; those reasons stay on your phone, and you can turn
+       quoting off in Settings. These notes are not sent to a server, and we cannot see whether you
+       receive them. On iPhone you can also choose to get our announcements, which work
+       differently &mdash; see <a href="#announcements">Announcements</a>. We do not run a
+       notification server of our own.</p>
+
+    <h2 id="announcements">Announcements (optional, iPhone only)</h2>
+    <p>In <strong>Settings &rsaquo; Announcements</strong> you can choose to get occasional short
+       notes from us about No Contact &mdash; new features, community news and, from time to time,
+       offers. At most one a week. It stays off until you turn it on and tap
+       <strong>Allow</strong>, and it needs notifications to be allowed and an iCloud sign-in. The
+       Android app has no announcements.</p>
+    <p>When you turn it on, the app saves one subscription in the app&rsquo;s public iCloud
+       database (Apple&rsquo;s CloudKit), under the random ID for No Contact described under
+       <a href="#community">Community link</a>. The subscription records only which group the app
+       is in (all users, or test builds) and the app language you chose, so the note arrives in
+       that language. When we publish an announcement, Apple delivers it to subscribed devices.
+       Everyone using the same language gets the same text; nothing about you or anything you wrote
+       is used to choose it. We do not receive your device&rsquo;s push token, your name or email,
+       or whether a note arrived or was opened. For one week, CloudKit&rsquo;s logs show us that this ID created, renewed or removed a subscription (the app
+       renews it about once a week and when you change the app language), with the time, platform
+       and system version; we
+       don&rsquo;t use them to identify anyone and we don&rsquo;t combine them with Superwall
+       data.</p>
+    <p>Turn it off in <strong>Settings &rsaquo; Announcements</strong> at any time; the app then
+       deletes the subscription from iCloud (if that fails, for example when you are offline, it tries again the next time you open the
+       app, and an announcement sent before then can still arrive).
+       Because the subscription belongs to your iCloud account, turning it off on one iPhone can
+       also stop announcements on your other iPhones signed in to that account. Announcements are
+       not a support or crisis service; if you need help now, visit
+       <a href="https://findahelpline.com">findahelpline.com</a>.</p>
 
     <h2 id="on-device-ai">On-device AI</h2>
     <p>On-device AI is available on iPhone only; the Android app does not include any AI
@@ -177,10 +206,11 @@
        <a href="#apple-ads">Apple Ads attribution</a>) is held by Superwall for as long as we use Superwall to run the paywall. It is
        linked to a support ID: a random code the app creates, not tied to your name or to any
        account.</p>
-    <p>On iPhone, the iCloud ID record and request logs described under
-       <a href="#community">Community link</a> are kept by Apple under its own policy; the logs are
-       visible to us for one week. Because neither tells us who you are, we can&rsquo;t match them
-       to a deletion request.</p>
+    <p>On iPhone, the iCloud ID record, the announcement subscription (only while Announcements is
+       on) and the request logs described under <a href="#community">Community link</a> and
+       <a href="#announcements">Announcements</a> are kept by Apple under its own policy; the logs
+       are visible to us for one week. Turning Announcements off deletes the subscription. Because
+       none of these tells us who you are, we can&rsquo;t match them to a deletion request.</p>
     <p>To ask for this data to be deleted, open <strong>Settings &rsaquo; Support ID</strong> in the
        app, copy the ID, then use <strong>Settings &rsaquo; Share feedback</strong> and paste it into
        the email. Sending it is up to you. We ask Superwall to delete the data linked to that ID;
@@ -271,7 +301,7 @@
        post-purchase answer, approximate location and diagnostic data described under <a href="#purchases">Purchases</a>
        and, on iPhone, the Apple Ads attribution described under
        <a href="#apple-ads">Apple Ads attribution</a> and the iCloud request details described
-       under <a href="#community">Community link</a>, all of which are not linked to your
+       under <a href="#community">Community link</a> and <a href="#announcements">Announcements</a>, all of which are not linked to your
        identity, and, on Android (Google Play version), the data Google&rsquo;s Play components
        handle as described there. The only advertisement in the app is the partner link
        described above: it is a plain link, it loads no ad-network code, and it does nothing at all
