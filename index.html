@@ -24,6 +24,10 @@
   .get-app p { margin:0 0 4px; }
   .play-badge { display:inline-block; line-height:0; }
   .play-badge img { display:block; height:80px; width:auto; max-width:100%; }
+  .store-badges { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:12px 16px; }
+  .store-badges a { display:inline-block; line-height:0; }
+  .store-badges .ag-badge img { display:block; height:54px; width:auto; max-width:100%; }
+  .get-app .store-note { margin:12px 0 0; font-size:.9rem; }
   footer { margin-top:48px; font-size:.85rem; }
 </style>
 </head>
@@ -37,10 +41,16 @@
 
     <div class="card get-app">
       <p><strong>No Contact is also on Android.</strong></p>
-      <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.burakdenizapps.nocontact">
-        <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
-             alt="Get it on Google Play" width="207" height="80">
-      </a>
+      <div class="store-badges">
+        <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.burakdenizapps.nocontact">
+          <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
+               alt="Get it on Google Play" width="207" height="80">
+        </a>
+        <a class="ag-badge" href="https://appgallery.huawei.com/app/C120259903">
+          <img src="appgallery-badge.png" alt="Explore it on AppGallery" width="180" height="54">
+        </a>
+      </div>
+      <p class="muted store-note">The AppGallery version is free and has no in-app purchases.</p>
     </div>
 
     <div class="card">
@@ -96,16 +106,17 @@
        cancelled at least 24 hours before the period ends. Manage or cancel any time in
        <strong>Settings → your name → Subscriptions</strong> on your iPhone. To restore a
        previous purchase, use <strong>Restore</strong> on the paywall.</p>
-    <p>On Android, in-app purchases, when offered, are billed through Google Play; manage them
+    <p>In the Google Play version of the Android app, in-app purchases, when offered, are billed through Google Play; manage them
        in Play Store › Payments &amp; subscriptions.</p>
 
     <h2>Privacy</h2>
-    <p>Your content &mdash; streak, reasons, journal, letters and voice notes &mdash; stays on your device and is never sent to us. To run the paywall and purchases, our provider Superwall receives a random device identifier, paywall events, your purchase history, an approximate location derived from your IP address and diagnostic data, not linked to your identity and not used for tracking. On Android, Google Play components also handle purchases. On iPhone, if you turn on Announcements, Apple's iCloud holds a subscription so it can deliver our occasional notes; we don't receive your push token or your content. Details: <a href="privacy.html">Privacy Policy</a>.</p>
+    <p>Your content &mdash; streak, reasons, journal, letters and voice notes &mdash; stays on your device and is never sent to us. On iPhone and in the Google Play version, to run the paywall and purchases, our provider Superwall receives a random device identifier, paywall events, your purchase history, an approximate location derived from your IP address and diagnostic data, not linked to your identity and not used for tracking. In the Google Play version of the Android app, Google Play components also handle purchases. The Android version on HUAWEI AppGallery is a separate build with no purchases and no Superwall; see the <a href="privacy.html#appgallery">Privacy Policy</a>. On iPhone, if you turn on Announcements, Apple's iCloud holds a subscription so it can deliver our occasional notes; we don't receive your push token or your content. Details: <a href="privacy.html">Privacy Policy</a>.</p>
 
     <footer class="muted">
       © 2026 Burak Deniz · No Contact<br>
       Google Play and the Google Play logo are trademarks of Google LLC.<br>
-      Android is a trademark of Google LLC.
+      Android is a trademark of Google LLC.<br>
+      HUAWEI and AppGallery are trademarks of Huawei.
     </footer>
   </div>
 </body>
